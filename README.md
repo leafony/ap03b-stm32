@@ -2,11 +2,13 @@
 
 AP03B STM32は、STM32duinoの既存のボード選択「Leafony AP03」を使用するマイコンリーフです。v1.1ではLQFP64の各GPIOを従来と同じLeafonyバス接点に接続します。
 
+| 表面 | 裏面 |
+| :---: | :---: |
+| ![AP03B STM32基板の表面](./output/top.png) | ![AP03B STM32基板の裏面](./output/bottom.png) |
+
 STM32L452RET6を搭載した、Leafony AP03B STM32リーフのハードウェア設計リポジトリです。KiCadの回路図・PCBレイアウト、単体基板のGerber・ドリルデータ、専用ライブラリ、部品表（BOM）を収録しています。
 
 設計を開く場合は [KiCadプロジェクト](./kicad/ap03b-stm32/ap03b-stm32.kicad_pro)、部品を確認する場合は [BOM](./docs/leafony-ap03b-stm32-bom.csv) から参照してください。
-
-![AP03B v1.1の表面と裏面。表面右下の側面発光LEDと、裏面のLeafonyロゴ](./docs/ap03b-stm32-v1.1.png)
 
 ## ハードウェア概要
 
